@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>Enigma Complete Replica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Enigma1</h1>
+
+<div class="container">
+
+  <!-- 机器 -->
+  <div class="machine-wrapper">
+
+    <div class="machine" id="machine">
+      <div class="deck">
+        <div class="rotor-controls">
+          <div class="rotor-control" data-rotor="0">
+            <div class="rotor-label">左转子</div>
+            <div class="select-label">型号</div>
+            <select class="rotor-type"></select>
+            <div class="select-label">初始字母</div>
+            <select class="rotor-pos"></select>
+            <div class="select-label">环设置</div>
+            <select class="rotor-ring"></select>
+          </div>
+          <div class="rotor-control" data-rotor="1">
+            <div class="rotor-label">中转子</div>
+            <div class="select-label">型号</div>
+            <select class="rotor-type"></select>
+            <div class="select-label">初始字母</div>
+            <select class="rotor-pos"></select>
+            <div class="select-label">环设置</div>
+            <select class="rotor-ring"></select>
+          </div>
+          <div class="rotor-control" data-rotor="2">
+            <div class="rotor-label">右转子</div>
+            <div class="select-label">型号</div>
+            <select class="rotor-type"></select>
+            <div class="select-label">初始字母</div>
+            <select class="rotor-pos"></select>
+            <div class="select-label">环设置</div>
+            <select class="rotor-ring"></select>
+          </div>
+          <div class="rotor-control" data-rotor="3">
+            <div class="rotor-label">希腊转子</div>
+            <div class="select-label">型号</div>
+            <select class="rotor-type"></select>
+            <div class="select-label">初始字母</div>
+            <select class="rotor-pos"></select>
+            <div class="select-label">环设置</div>
+            <select class="rotor-ring"></select>
+          </div>
+        </div>
+        <div class="reflector-control">
+          <div class="rotor-label">薄反射器</div>
+          <select id="reflectorSelect"></select>
+        </div>
+        <div class="rotor-section">
+          <div class="rotor-stack" data-rotor="0">
+            <button class="rotor-btn" data-action="up">▲</button>
+            <div class="rotor-display"></div>
+            <button class="rotor-btn" data-action="down">▼</button>
+          </div>
+          <div class="rotor-stack" data-rotor="1">
+            <button class="rotor-btn" data-action="up">▲</button>
+            <div class="rotor-display"></div>
+            <button class="rotor-btn" data-action="down">▼</button>
+          </div>
+          <div class="rotor-stack" data-rotor="2">
+            <button class="rotor-btn" data-action="up">▲</button>
+            <div class="rotor-display"></div>
+            <button class="rotor-btn" data-action="down">▼</button>
+          </div>
+          <div class="rotor-stack" data-rotor="3">
+            <button class="rotor-btn" data-action="up">▲</button>
+            <div class="rotor-display"></div>
+            <button class="rotor-btn" data-action="down">▼</button>
+          </div>
+        </div>
+
+        <div class="lampboard" id="lampboard"></div>
+
+        <div class="keyboard" id="keyboard"></div>
+      </div>
+    </div>
+
+    <!-- 插线板侧面 -->
+    <div class="plugboard-view" id="plugboardView">
+      <div class="plugboard-title">插线板</div>
+      <svg id="plugSvg"></svg>
+      <div class="plug-grid" id="plugGrid"></div>
+    </div>
+
+  </div>
+
+  <!-- 笔记本 -->
+  <div class="notebook">
+    <h2>记录本</h2>
+    <div id="notebookText"><span id="notebookContent"></span><span class="cursor"></span></div>
+  </div>
+
+</div>
+
+<div class="control-bar">
+  <button id="togglePlugboardBtn">插线板</button>
+  <button id="clearKey">清空记录</button>
+  <button id="spaceKey">空格</button>
+  <button id="deleteKey">删除</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
